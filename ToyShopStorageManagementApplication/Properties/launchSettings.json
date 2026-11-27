@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ToyShopStorageManagementApplication (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "ToyShopStorageManagementApplication (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
