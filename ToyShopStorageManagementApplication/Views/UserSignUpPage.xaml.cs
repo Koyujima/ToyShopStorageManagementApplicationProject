@@ -27,4 +27,8 @@ public sealed partial class UserSignUpPage : Page
     {
         InitializeComponent();
     }
+    private async void SignUpButton_Click(object sender, RoutedEventArgs e)
+    {
+        // throw new NotImplementedException();
+    }
 }

@@ -19,7 +19,10 @@
             <RowDefinition Height="Auto"/>
         </Grid.RowDefinitions>
         <TitleBar x:Name="AppTitleBar"
-                  Title="Toy Shop Manager">
+                  Title="Toy Shop Manager"
+                  IsBackButtonVisible="True"
+                  IsBackButtonEnabled="{x:Bind rootFrame.CanGoBack, Mode=OneWay}"
+                  BackRequested="AppTitleBar_BackRequested">
             <TitleBar.IconSource>
                 <FontIconSource Glyph="&#xE7BF;"/>
             </TitleBar.IconSource>

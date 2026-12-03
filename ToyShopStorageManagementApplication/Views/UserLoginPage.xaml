@@ -10,9 +10,8 @@
     <Grid>
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/>
-            <RowDefinition Height="Auto"/>
         </Grid.RowDefinitions>
-        <StackPanel Orientation="Vertical" 
+        <StackPanel Orientation="Vertical"
                     Grid.Row="0"
                     Spacing="10">
             <TextBox x:Name="UsernameTextBox"

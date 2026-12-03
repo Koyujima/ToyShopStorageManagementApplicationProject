@@ -43,7 +43,7 @@ namespace ToyShopStorageManagementApplication.Views
 
         private async void SignUpButton_Click(object sender, RoutedEventArgs e)
         {
-
+            this.Frame.Navigate(typeof(UserSignUpPage));
         }
     }
 }
