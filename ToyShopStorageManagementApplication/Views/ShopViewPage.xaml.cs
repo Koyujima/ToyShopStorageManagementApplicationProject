@@ -21,9 +21,9 @@ namespace ToyShopStorageManagementApplication.Views
     /// <summary>
     /// An empty page that can be used on its own or navigated to within a Frame.
     /// </summary>
-    public sealed partial class UserRegisterPage : Page
+    public sealed partial class ShopViewPage : Page
     {
-        public UserRegisterPage()
+        public ShopViewPage()
         {
             InitializeComponent();
         }

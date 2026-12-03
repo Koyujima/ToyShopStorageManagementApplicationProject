@@ -7,8 +7,36 @@
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     mc:Ignorable="d">
-
     <Grid>
-
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <StackPanel Orientation="Vertical"
+                    Grid.Row="0"
+                    Spacing="10">
+            <TextBox x:Name="UsernameTextBox"
+                 Header="Username"
+                 PlaceholderText="Enter your username here..."
+                 Width="300"/>
+            <PasswordBox x:Name="PasswordBox"
+                         Header="Password"
+                         PlaceholderText="Enter your password here..."
+                         Width="300"/>
+            <StackPanel HorizontalAlignment="Center"
+                        Margin="0, 16, 0, 0"
+                        Spacing="60"
+                        Orientation="Horizontal">
+                <Button x:Name="LoginButton"
+                    Click="LoginButton_Click"
+                    Style="{StaticResource AccentButtonStyle}"
+                    HorizontalAlignment="Stretch"
+                    Content="Login"/>
+                <Button x:Name="SignUpButton"
+                    Click="SignUpButton_Click"
+                    Style="{StaticResource SubtleButtonStyle}"
+                    HorizontalAlignment="Stretch"
+                    Content="Sign Up"/>
+            </StackPanel>
+        </StackPanel>
     </Grid>
 </Page>

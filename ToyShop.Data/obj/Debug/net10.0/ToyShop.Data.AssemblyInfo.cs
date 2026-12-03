@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ToyShop.Data")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+78274c03ef29878c050ecab822221eea2f5c413c")]
 [assembly: System.Reflection.AssemblyProductAttribute("ToyShop.Data")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ToyShop.Data")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
