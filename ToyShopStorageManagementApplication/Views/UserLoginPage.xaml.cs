@@ -34,7 +34,16 @@ namespace ToyShopStorageManagementApplication.Views
 
         private void UserLoginPage_Loaded(object sender, RoutedEventArgs e)
         {
-            throw new NotImplementedException();
+            // throw new NotImplementedException();
+        }
+        private async void LoginButton_Click(object sender, RoutedEventArgs e)
+        {
+
+        }
+
+        private async void SignUpButton_Click(object sender, RoutedEventArgs e)
+        {
+
         }
     }
 }
