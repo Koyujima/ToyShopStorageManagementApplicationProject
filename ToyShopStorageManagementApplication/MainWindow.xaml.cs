@@ -26,6 +26,8 @@ namespace ToyShopStorageManagementApplication
         public MainWindow()
         {
             InitializeComponent();
+            ExtendsContentIntoTitleBar = true;
+            SetTitleBar(AppTitleBar);
         }
     }
 }
