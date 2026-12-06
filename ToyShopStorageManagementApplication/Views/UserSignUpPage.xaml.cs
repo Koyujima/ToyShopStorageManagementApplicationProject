@@ -30,5 +30,6 @@ public sealed partial class UserSignUpPage : Page
     private async void SignUpButton_Click(object sender, RoutedEventArgs e)
     {
         // throw new NotImplementedException();
+        this.Frame.Navigate(typeof(UserLoginPage));
     }
 }

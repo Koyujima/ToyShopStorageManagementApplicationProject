@@ -3,28 +3,52 @@
   "WorkspaceRootPath": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|e:\\program\\projects\\c# project\\toyshopstoragemanagementapplicationproject\\toyshopstoragemanagementapplication\\views\\accountsettingpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|solutionrelative:toyshopstoragemanagementapplication\\views\\accountsettingpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|e:\\program\\projects\\c# project\\toyshopstoragemanagementapplicationproject\\toyshopstoragemanagementapplication\\views\\yourshoppage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|solutionrelative:toyshopstoragemanagementapplication\\views\\yourshoppage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|e:\\program\\projects\\c# project\\toyshopstoragemanagementapplicationproject\\toyshopstoragemanagementapplication\\views\\accountsettingpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|solutionrelative:toyshopstoragemanagementapplication\\views\\accountsettingpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|e:\\program\\projects\\c# project\\toyshopstoragemanagementapplicationproject\\toyshopstoragemanagementapplication\\views\\yourshoppage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|solutionrelative:toyshopstoragemanagementapplication\\views\\yourshoppage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|e:\\program\\projects\\c# project\\toyshopstoragemanagementapplicationproject\\toyshopstoragemanagementapplication\\views\\homepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|solutionrelative:toyshopstoragemanagementapplication\\views\\homepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|e:\\program\\projects\\c# project\\toyshopstoragemanagementapplicationproject\\toyshopstoragemanagementapplication\\views\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|solutionrelative:toyshopstoragemanagementapplication\\views\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|e:\\program\\projects\\c# project\\toyshopstoragemanagementapplicationproject\\toyshopstoragemanagementapplication\\views\\userloginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|solutionrelative:toyshopstoragemanagementapplication\\views\\userloginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|e:\\program\\projects\\c# project\\toyshopstoragemanagementapplicationproject\\toyshopstoragemanagementapplication\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|solutionrelative:toyshopstoragemanagementapplication\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|e:\\program\\projects\\c# project\\toyshopstoragemanagementapplicationproject\\toyshopstoragemanagementapplication\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|solutionrelative:toyshopstoragemanagementapplication\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|e:\\program\\projects\\c# project\\toyshopstoragemanagementapplicationproject\\toyshopstoragemanagementapplication\\views\\usersignuppage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|solutionrelative:toyshopstoragemanagementapplication\\views\\usersignuppage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|e:\\program\\projects\\c# project\\toyshopstoragemanagementapplicationproject\\toyshopstoragemanagementapplication\\views\\usersignuppage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|solutionrelative:toyshopstoragemanagementapplication\\views\\usersignuppage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|e:\\program\\projects\\c# project\\toyshopstoragemanagementapplicationproject\\toyshopstoragemanagementapplication\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|solutionrelative:toyshopstoragemanagementapplication\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|e:\\program\\projects\\c# project\\toyshopstoragemanagementapplicationproject\\toyshopstoragemanagementapplication\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|solutionrelative:toyshopstoragemanagementapplication\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|e:\\program\\projects\\c# project\\toyshopstoragemanagementapplicationproject\\toyshopstoragemanagementapplication\\views\\userloginpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
       "RelativeMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|solutionrelative:toyshopstoragemanagementapplication\\views\\userloginpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|e:\\program\\projects\\c# project\\toyshopstoragemanagementapplicationproject\\toyshopstoragemanagementapplication\\views\\usersignuppage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A587020-E562-9288-CA77-D061EA6BFBD5}|ToyShopStorageManagementApplication\\ToyShopStorageManagementApplication.csproj|solutionrelative:toyshopstoragemanagementapplication\\views\\usersignuppage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9BFA6A18-B4F8-AB66-0A8C-CB8AFF9EB6D7}|ToyShop.Data\\ToyShop.Data.csproj|e:\\program\\projects\\c# project\\toyshopstoragemanagementapplicationproject\\toyshop.data\\toyshopdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -74,7 +98,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -102,85 +126,163 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "UserLoginPage.xaml.cs",
-              "DocumentMoniker": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\Views\\UserLoginPage.xaml.cs",
-              "RelativeDocumentMoniker": "ToyShopStorageManagementApplication\\Views\\UserLoginPage.xaml.cs",
-              "ToolTip": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\Views\\UserLoginPage.xaml.cs",
-              "RelativeToolTip": "ToyShopStorageManagementApplication\\Views\\UserLoginPage.xaml.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-01T06:21:06.11Z",
+              "DocumentIndex": 0,
+              "Title": "AccountSettingPage.xaml",
+              "DocumentMoniker": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\Views\\AccountSettingPage.xaml",
+              "RelativeDocumentMoniker": "ToyShopStorageManagementApplication\\Views\\AccountSettingPage.xaml",
+              "ToolTip": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\Views\\AccountSettingPage.xaml",
+              "RelativeToolTip": "ToyShopStorageManagementApplication\\Views\\AccountSettingPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-06T10:55:03.581Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
+              "Title": "HomePage.xaml.cs",
+              "DocumentMoniker": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\Views\\HomePage.xaml.cs",
+              "RelativeDocumentMoniker": "ToyShopStorageManagementApplication\\Views\\HomePage.xaml.cs",
+              "ToolTip": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\Views\\HomePage.xaml.cs*",
+              "RelativeToolTip": "ToyShopStorageManagementApplication\\Views\\HomePage.xaml.cs*",
+              "ViewState": "AgIAABUAAAAAAAAAAAArwCwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T04:57:11.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "YourShopPage.xaml",
+              "DocumentMoniker": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\Views\\YourShopPage.xaml",
+              "RelativeDocumentMoniker": "ToyShopStorageManagementApplication\\Views\\YourShopPage.xaml",
+              "ToolTip": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\Views\\YourShopPage.xaml",
+              "RelativeToolTip": "ToyShopStorageManagementApplication\\Views\\YourShopPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-06T10:24:00.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "YourShopPage.xaml.cs",
+              "DocumentMoniker": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\Views\\YourShopPage.xaml.cs",
+              "RelativeDocumentMoniker": "ToyShopStorageManagementApplication\\Views\\YourShopPage.xaml.cs",
+              "ToolTip": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\Views\\YourShopPage.xaml.cs",
+              "RelativeToolTip": "ToyShopStorageManagementApplication\\Views\\YourShopPage.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T10:24:29.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountSettingPage.xaml.cs",
+              "DocumentMoniker": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\Views\\AccountSettingPage.xaml.cs",
+              "RelativeDocumentMoniker": "ToyShopStorageManagementApplication\\Views\\AccountSettingPage.xaml.cs",
+              "ToolTip": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\Views\\AccountSettingPage.xaml.cs",
+              "RelativeToolTip": "ToyShopStorageManagementApplication\\Views\\AccountSettingPage.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T11:03:24.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "UserLoginPage.xaml",
               "DocumentMoniker": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\Views\\UserLoginPage.xaml",
               "RelativeDocumentMoniker": "ToyShopStorageManagementApplication\\Views\\UserLoginPage.xaml",
               "ToolTip": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\Views\\UserLoginPage.xaml",
               "RelativeToolTip": "ToyShopStorageManagementApplication\\Views\\UserLoginPage.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAuAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA0AAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-01T06:18:08.301Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
+              "Title": "HomePage.xaml",
+              "DocumentMoniker": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\Views\\HomePage.xaml",
+              "RelativeDocumentMoniker": "ToyShopStorageManagementApplication\\Views\\HomePage.xaml",
+              "ToolTip": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\Views\\HomePage.xaml",
+              "RelativeToolTip": "ToyShopStorageManagementApplication\\Views\\HomePage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-03T09:54:25.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserLoginPage.xaml.cs",
+              "DocumentMoniker": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\Views\\UserLoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "ToyShopStorageManagementApplication\\Views\\UserLoginPage.xaml.cs",
+              "ToolTip": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\Views\\UserLoginPage.xaml.cs",
+              "RelativeToolTip": "ToyShopStorageManagementApplication\\Views\\UserLoginPage.xaml.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAQwCkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T06:21:06.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "UserSignUpPage.xaml",
               "DocumentMoniker": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\Views\\UserSignUpPage.xaml",
               "RelativeDocumentMoniker": "ToyShopStorageManagementApplication\\Views\\UserSignUpPage.xaml",
               "ToolTip": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\Views\\UserSignUpPage.xaml",
               "RelativeToolTip": "ToyShopStorageManagementApplication\\Views\\UserSignUpPage.xaml",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAACYAAAAnAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACQAAAA8AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-03T04:28:20.249Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 8,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\MainWindow.xaml",
               "RelativeDocumentMoniker": "ToyShopStorageManagementApplication\\MainWindow.xaml",
               "ToolTip": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\MainWindow.xaml",
               "RelativeToolTip": "ToyShopStorageManagementApplication\\MainWindow.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA7AAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-01T06:17:56.684Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 9,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "ToyShopStorageManagementApplication\\MainWindow.xaml.cs",
               "ToolTip": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\MainWindow.xaml.cs",
               "RelativeToolTip": "ToyShopStorageManagementApplication\\MainWindow.xaml.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAxwCQAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAuwCYAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-01T09:47:46.671Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 11,
               "Title": "UserSignUpPage.xaml.cs",
               "DocumentMoniker": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\Views\\UserSignUpPage.xaml.cs",
               "RelativeDocumentMoniker": "ToyShopStorageManagementApplication\\Views\\UserSignUpPage.xaml.cs",
               "ToolTip": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\Views\\UserSignUpPage.xaml.cs",
               "RelativeToolTip": "ToyShopStorageManagementApplication\\Views\\UserSignUpPage.xaml.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAUwCIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAUwCAAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-03T04:28:32.011Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 12,
               "Title": "ToyShopDbContext.cs",
               "DocumentMoniker": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShop.Data\\ToyShopDbContext.cs",
               "RelativeDocumentMoniker": "ToyShop.Data\\ToyShopDbContext.cs",
@@ -188,12 +290,11 @@
               "RelativeToolTip": "ToyShop.Data\\ToyShopDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-27T06:48:14.652Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-27T06:48:14.652Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 13,
               "Title": "App.xaml",
               "DocumentMoniker": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShopStorageManagementApplication\\App.xaml",
               "RelativeDocumentMoniker": "ToyShopStorageManagementApplication\\App.xaml",
@@ -201,11 +302,12 @@
               "RelativeToolTip": "ToyShopStorageManagementApplication\\App.xaml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-01T06:11:11.092Z"
+              "WhenOpened": "2026-12-01T06:11:11.092Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 14,
               "Title": "VatPham.cs",
               "DocumentMoniker": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShop.Data\\Models\\VatPham.cs",
               "RelativeDocumentMoniker": "ToyShop.Data\\Models\\VatPham.cs",
@@ -217,7 +319,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 15,
               "Title": "TatCaNguoiDung.cs",
               "DocumentMoniker": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShop.Data\\Models\\TatCaNguoiDung.cs",
               "RelativeDocumentMoniker": "ToyShop.Data\\Models\\TatCaNguoiDung.cs",
@@ -229,7 +331,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 16,
               "Title": "ConNguoi.cs",
               "DocumentMoniker": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShop.Data\\Models\\Entity\\ConNguoi.cs",
               "RelativeDocumentMoniker": "ToyShop.Data\\Models\\Entity\\ConNguoi.cs",
@@ -241,7 +343,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 17,
               "Title": "NguoiDung.cs",
               "DocumentMoniker": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShop.Data\\Models\\Entity\\NguoiDung.cs",
               "RelativeDocumentMoniker": "ToyShop.Data\\Models\\Entity\\NguoiDung.cs",
@@ -253,7 +355,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 18,
               "Title": "NhanVien.cs",
               "DocumentMoniker": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShop.Data\\Models\\Entity\\NhanVien.cs",
               "RelativeDocumentMoniker": "ToyShop.Data\\Models\\Entity\\NhanVien.cs",
@@ -265,7 +367,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 19,
               "Title": "PhongBan.cs",
               "DocumentMoniker": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShop.Data\\Models\\Entity\\PhongBan.cs",
               "RelativeDocumentMoniker": "ToyShop.Data\\Models\\Entity\\PhongBan.cs",
@@ -277,7 +379,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 20,
               "Title": "LoaiSanPham.cs",
               "DocumentMoniker": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShop.Data\\Models\\SanPham\\LoaiSanPham.cs",
               "RelativeDocumentMoniker": "ToyShop.Data\\Models\\SanPham\\LoaiSanPham.cs",
@@ -289,7 +391,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 21,
               "Title": "NhomSanPham.cs",
               "DocumentMoniker": "E:\\Program\\Projects\\C# Project\\ToyShopStorageManagementApplicationProject\\ToyShop.Data\\Models\\SanPham\\NhomSanPham.cs",
               "RelativeDocumentMoniker": "ToyShop.Data\\Models\\SanPham\\NhomSanPham.cs",

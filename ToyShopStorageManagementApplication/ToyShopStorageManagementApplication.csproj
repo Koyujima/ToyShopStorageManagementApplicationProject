@@ -14,9 +14,10 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
   <ItemGroup>
-    <None Remove="Views\ShopViewPage.xaml" />
+    <None Remove="Views\AccountSettingPage.xaml" />
     <None Remove="Views\UserLoginPage.xaml" />
     <None Remove="Views\UserSignUpPage.xaml" />
+    <None Remove="Views\YourShopPage.xaml" />
   </ItemGroup>
 
   <ItemGroup>
@@ -62,7 +63,13 @@
     <None Update="appsettings.json">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
-    <Page Update="Views\ShopViewPage.xaml">
+    <Page Update="Views\AccountSettingPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="Views\YourShopPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="Views\HomePage.xaml">
       <Generator>MSBuild:Compile</Generator>
     </Page>
     <Page Update="Views\UserSignUpPage.xaml">

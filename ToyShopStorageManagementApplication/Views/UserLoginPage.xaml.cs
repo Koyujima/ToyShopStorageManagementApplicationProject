@@ -38,12 +38,13 @@ namespace ToyShopStorageManagementApplication.Views
         }
         private async void LoginButton_Click(object sender, RoutedEventArgs e)
         {
-
+            Frame.Navigate(typeof(HomePage));
+            Frame.BackStack.Clear();
         }
 
         private async void SignUpButton_Click(object sender, RoutedEventArgs e)
         {
-            this.Frame.Navigate(typeof(UserSignUpPage));
+            Frame.Navigate(typeof(UserSignUpPage));
         }
     }
 }

@@ -10,6 +10,7 @@ using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Runtime.InteropServices.WindowsRuntime;
+using ToyShopStorageManagementApplication.Views;
 using Windows.Foundation;
 using Windows.Foundation.Collections;
 
@@ -28,6 +29,7 @@ namespace ToyShopStorageManagementApplication
             InitializeComponent();
             ExtendsContentIntoTitleBar = true;
             SetTitleBar(AppTitleBar);
+            rootFrame.Navigate(typeof(UserLoginPage));
         }
 
         private void AppTitleBar_BackRequested(TitleBar sender, object args)

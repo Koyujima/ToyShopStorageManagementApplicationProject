@@ -21,11 +21,30 @@ namespace ToyShopStorageManagementApplication.Views
     /// <summary>
     /// An empty page that can be used on its own or navigated to within a Frame.
     /// </summary>
-    public sealed partial class ShopViewPage : Page
+    public sealed partial class HomePage : Page
     {
-        public ShopViewPage()
+        public HomePage()
         {
             InitializeComponent();
+            contentFrame.Navigate(typeof(YourShopPage));
+        }
+        protected override void OnNavigatedTo(NavigationEventArgs e)
+        {
+            base.OnNavigatedTo(e);
+
+            if(e.Parameter != null && e.Parameter is Frame frame)
+            {
+                contentFrame = frame;
+            }
+        }
+        private void NavigationView_SelectionChanged(NavigationView sender, NavigationViewSelectionChangedEventArgs args)
+        {
+            var selectedItem = (NavigationViewItem)args.SelectedItem;
+            if (selectedItem.Tag is string type && Type.GetType(type) != null)
+            {
+                Type pageType = Type.GetType(type)!;
+                contentFrame.Navigate(pageType);
+            }
         }
     }
 }
